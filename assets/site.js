@@ -98,7 +98,8 @@
     { v: 'v1.0.9',   date: 'Oct 2026', title: 'The big redesign', bullets: ['New home with Daily Rewards', 'Link Account to keep your progress', 'Share a puzzle as a card', 'New character art, made for tablets'] },
     { v: 'v1.0.91',  date: 'Oct 2026', title: 'Polish and fixes', bullets: ['Bug fixes and stability', 'Small polish across the game'] },
     { v: 'v1.0.92',  date: 'Oct 2026', title: 'You have mail', bullets: ['New Mailbox on the home screen', 'Clearer How to Play', 'Smoother loading and screen slides', 'Better fit on bigger screens'] },
-    { v: 'v1.1.0',   date: 'Nov 2026', title: 'Lights off, hints on', bullets: ['Dark mode in Settings', 'Smart hint explains the next move', 'Thanksgiving event: find 5 hidden'] }
+    { v: 'v1.1.0',   date: 'Nov 2026', title: 'Lights off, hints on', bullets: ['Dark mode in Settings', 'Smart hint explains the next move', 'Thanksgiving event: find 5 hidden'] },
+    { v: 'v1.2.1',   date: 'Dec 2026', title: 'In full bloom', bullets: ['Flower Garden: 25 new characters', 'Fragments now Mosanite, none lost', 'Cheaper, easier character unlocks', 'Purchases now on the home screen'] }
   ];
 
   const track = document.getElementById('cardTrack');
